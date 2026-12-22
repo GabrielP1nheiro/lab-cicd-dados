@@ -29,4 +29,4 @@ def vendas_por_pais(pais: str) -> dict:
 
     return {"pais": pais, "pedidos": pedidos, "receita": receita, "moeda": "BRL"}
 
-
+variavel_teste = "Olá mundo!"
